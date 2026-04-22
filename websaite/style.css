@@ -1,0 +1,162 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#222;
+}
+
+header{
+background:linear-gradient(135deg,#2563eb,#4f46e5);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+color:white;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+}
+
+.search-box{
+padding:12px 18px;
+width:300px;
+border:none;
+border-radius:30px;
+outline:none;
+}
+
+.hero{
+background:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+color:#555;
+margin-bottom:25px;
+}
+
+.hero button{
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:#2563eb;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.categories{
+padding:50px 8%;
+}
+
+.categories h2{
+margin-bottom:20px;
+}
+
+.category-list{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.category{
+background:white;
+padding:14px 25px;
+border-radius:30px;
+box-shadow:0 4px 12px rgba(0,0,0,.08);
+cursor:pointer;
+transition:.3s;
+}
+
+.category:hover{
+background:#2563eb;
+color:white;
+}
+
+.apps{
+padding:50px 8%;
+}
+
+.apps h2{
+margin-bottom:30px;
+}
+
+.app-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 6px 18px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.app-icon{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+color:#666;
+margin-bottom:15px;
+}
+
+.tag{
+display:inline-block;
+background:#e8efff;
+color:#2563eb;
+padding:6px 12px;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+.download-btn{
+display:inline-block;
+background:#16a34a;
+color:white;
+padding:12px 22px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#111827;
+color:#ccc;
+text-align:center;
+padding:30px;
+margin-top:60px;
+}
+
+@media(max-width:700px){
+.hero h1{
+font-size:38px;
+}
+}
